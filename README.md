@@ -37,5 +37,5 @@ I am a cybersecurity enthusiast actively exploring web architecture and offensiv
 ---
 
 ### 📬 Connect with Me
-- 💼 **LinkedIn:** [linkedin.com/in/muhammed-mustafa-ayyildiz]([https://linkedin.com/in/muhammed-mustafa-ayyildiz](https://www.linkedin.com/in/muhammed-mustafa-ayyildiz-3a8097386/))
+- 💼 **LinkedIn:** [linkedin.com/in/muhammed-mustafa-ayyildiz](https://linkedin.com/in/muhammed-mustafa-ayyildiz)
 - 📧 **Email:** muhammederendemirkiran@gmail.com
